@@ -1,0 +1,86 @@
+/* ============================= */
+/* SAFE glass ring style         */
+/* ============================= */
+
+window#waybar {
+    background: transparent;
+
+    font-size: 12px;
+    border: none;
+    box-shadow: none;
+
+}
+
+.module {
+    background: rgba(30, 30, 46, 0.55);
+    /* glass color */
+    color: #E6E7E7;
+
+    padding: 0 5px;
+    margin: 2px;
+    border-radius: 12px;
+
+    /* Ring */
+    border: 1.5px solid rgba(203, 18, 18, 0.35);
+
+    /* Glow (GTK-safe) */
+    box-shadow:
+        inset 0 0 0 1px rgba(195, 172, 172, 0.15),
+        0 0 6px rgba(255, 255, 255, 0.15);
+
+    transition: all 0.25s ease;
+}
+
+
+#clock {
+    border-color: #FF8AFF;
+}
+
+#cpu {
+    border-color: #8A8AFF;
+}
+
+#memory {
+    border-color: #8A8AFF;
+}
+
+#network {
+    border-color: #BF40BF;
+}
+
+#pulseaudio {
+    border-color: #40E0D0;
+}
+
+#bluetooth {
+    border-color: #72D792;
+}
+
+
+#workspaces button {
+background: rgba(23, 23, 23, 0.0);
+    color: #A1BDCE;
+    box-shadow: none;
+	text-shadow: none;
+    border-radius: 9px;
+    transition: 0.2s ease;
+    padding-left: 4px;
+    padding-right: 4px;
+ /*   animation: ws_normal 20s ease-in-out 1; */
+}
+#workspaces button.active {
+
+ 
+  /* background-image: url("/home/anik/Documents/bar1.png");*/  
+    transition: all 0.3s ease;
+    padding-left: 4px;
+    padding-right: 4px;
+  /*  transition: all 0.4s cubic-bezier(.55,0.68,.48,1.682); */
+}
+
+#workspaces button:hover {
+    background: none;
+    color: #72D792;
+    animation: ws_hover 20s ease-in-out 1;
+    transition: all 0.5s cubic-bezier(.55,-0.68,.48,1.682);
+}
